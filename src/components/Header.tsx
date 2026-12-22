@@ -92,10 +92,24 @@ const Header = () => {
       <div className="w-full h-full flex items-center justify-between px-4 md:px-8 lg:px-16">
         {/* Logo - Left */}
         <div className="z-50 shrink-0 flex-1 flex flex-col gap-1">
-          <Link to="/" onClick={() => setIsMenuOpen(false)} className="text-xl md:text-2xl font-extrabold tracking-tighter italic">
-            HIMALAYAN<span className="text-primary">HARMONY</span>
+          <Link
+            to="/"
+            onClick={() => setIsMenuOpen(false)}
+            className="flex items-center gap-3 group"
+          >
+            <img
+              src="/akivlogo.png"
+              alt="AKIV Logo"
+              className="h-9 md:h-11 w-auto object-contain group-hover:scale-105 transition-transform"
+              style={{filter: "brightness(0) invert(1)"}}
+            />
+            <div className="flex flex-col">
+              <span className="text-lg md:text-xl font-extrabold tracking-tighter italic text-white leading-tight">
+                HIMALAYAN<span className="text-primary">HARMONY</span>
+              </span>
+            </div>
           </Link>
-          <div className="hidden lg:flex items-center gap-1.5">
+          {/* <div className="hidden lg:flex items-center gap-1.5">
             {[
               { src: "/sponsor1.jpeg", alt: "Escape Wanchai", href: "https://www.escapehk.com/" },
               { src: "/sponsor2.jpeg", alt: "Bar 109 Wanchai", href: "https://www.bar109.hk/" },
@@ -119,7 +133,7 @@ const Header = () => {
                 </div>
               )
             ))}
-          </div>
+          </div> */}
         </div>
 
         {/* Desktop Navigation - Centered */}

@@ -214,7 +214,7 @@ const Footer = () => {
         </div>
 
         {/* Sponsors Strip */}
-        <div className="py-6 border-t border-white/5 flex flex-col items-center gap-4">
+        {/* <div className="py-6 border-t border-white/5 flex flex-col items-center gap-4">
           <p className="text-[10px] uppercase tracking-widest text-gray-600 font-bold">
             Proudly Sponsored By
           </p>
@@ -316,7 +316,7 @@ const Footer = () => {
               </a>
             ))}
           </div>
-        </div>
+        </div> */}
 
         <motion.div
           className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4"
