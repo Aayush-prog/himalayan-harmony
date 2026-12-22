@@ -21,7 +21,7 @@ const PageHeader = ({
       <motion.img
         src={bgImage}
         alt="Background"
-        className="absolute inset-0 w-2/3 h-2/3 object-cover object-center z-0"
+        className="absolute inset-0 w-full h-full object-cover object-center z-0"
         initial={{ scale: 1.1, filter: "grayscale(0%)" }}
         animate={{ scale: 1, filter: "grayscale(20%)" }}
         transition={{ duration: 1.2, ease: "easeOut" }}

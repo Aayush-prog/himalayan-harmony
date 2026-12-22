@@ -24,7 +24,7 @@ export default function SponsorshipPage() {
         <div className="mb-20">
           <FadeInUp>
             <h2 className="text-center text-3xl md:text-4xl font-black text-white uppercase italic mb-12">
-              Our <span className="text-primary">Sponsors</span>
+              Past <span className="text-primary">Sponsors</span>
             </h2>
           </FadeInUp>
 
@@ -95,7 +95,7 @@ export default function SponsorshipPage() {
         </div>
 
         {/* Brand Partners */}
-        <div className="mb-20">
+        {/* <div className="mb-20">
           <FadeInUp>
             <h2 className="text-center text-3xl md:text-4xl font-black text-white uppercase italic mb-12">
               Brand <span className="text-primary">Partners</span>
@@ -132,7 +132,7 @@ export default function SponsorshipPage() {
               </StaggerItem>
             ))}
           </StaggerContainer>
-        </div>
+        </div> */}
 
         {/* Benefits Grid */}
         <div className="mb-20">
